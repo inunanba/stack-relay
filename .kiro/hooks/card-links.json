@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Card links",
+      "description": "Kiro IDE 1.x form of link-check.kiro.hook: re-check every card link after the agent saves the stack data.",
+      "trigger": "PostFileSave",
+      "matcher": "src/stacks\\.js$",
+      "action": { "type": "command", "command": "npm run links" },
+      "timeout": 60
+    }
+  ]
+}

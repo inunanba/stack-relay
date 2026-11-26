@@ -1,0 +1,14 @@
+{
+  "name": "Card links",
+  "version": "1",
+  "when": {
+    "type": "fileSaved",
+    "patterns": [
+      "src/stacks.js"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npm run links"
+  }
+}

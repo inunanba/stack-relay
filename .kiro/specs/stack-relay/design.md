@@ -1,0 +1,2 @@
+# Design
+Two immutable authored stack versions, with stable card IDs, links, revision and declared change class. A record has version, path and reasons keyed by card ID. The app retains records as separate local entries. The pure comparator validates the old route, then walks it in order and returns the first affected card plus carried and history-only evidence. Unknown data takes the inventory fallback. The browser is independent of hooks; local hooks check link integrity and the regression suite. No account, network API or real equipment.

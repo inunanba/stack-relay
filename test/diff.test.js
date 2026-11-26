@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {compare} from '../src/diff.js';
+import {fixture,stacks} from '../src/stacks.js';
+const tweak=(id,change,extra={})=>({id:'v2',cards:{...stacks.v1.cards,[id]:{...stacks.v1.cards[id],rev:2,change,...extra}}});
+test('v1 route remains valid',()=>{const r=compare(fixture,stacks.v1,stacks.v1);assert.deepEqual(r.history,[1,2,3,4,6]);assert.equal(r.target,null);assert.deepEqual(r.kept,[2,3,4]);});
+test('v2 revisits 3, keeps 2, and preserves old record',()=>{const old=structuredClone(fixture);const r=compare(fixture,stacks.v1,stacks.v2);assert.equal(r.target,3);assert.deepEqual(r.kept,[2]);assert.deepEqual(r.review,[3,4]);assert.deepEqual(fixture,old);});
+test('unknown revision falls back to 2',()=>{const r=compare(fixture,stacks.v1,tweak(3,'unknown'));assert.equal(r.target,2);assert.deepEqual(r.kept,[]);assert.deepEqual(r.history,fixture.path);});
+test('off-route card 5 leaves checks intact',()=>{const r=compare(fixture,stacks.v1,tweak(5,'check'));assert.equal(r.target,null);assert.deepEqual(r.kept,[2,3,4]);});
+test('card 4 only keeps 2 and 3',()=>{const r=compare(fixture,stacks.v1,tweak(4,'check'));assert.equal(r.target,4);assert.deepEqual(r.kept,[2,3]);});
+test('explicit visual-only revision carries checks',()=>assert.equal(compare(fixture,stacks.v1,tweak(3,'visual')).target,null));
+test('removed card or unclassified exit change falls back',()=>{const cards={...stacks.v2.cards};delete cards[4];assert.equal(compare(fixture,stacks.v1,{cards}).target,2);assert.equal(compare(fixture,stacks.v1,tweak(3,'visual',{links:[5]})).target,2);});

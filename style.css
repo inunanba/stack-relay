@@ -1,0 +1,32 @@
+:root{--ink:#17383d;--deep:#102f35;--paper:#fffaf0;--mint:#d8eadb;--sage:#5d9a83;--coral:#e06b45;--gold:#ffd56a}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#e9e4d5 0,#f4efdf 45%,#dce9dc 100%);color:var(--deep);font:16px system-ui,sans-serif}
+main{max-width:920px;margin:clamp(12px,5vw,52px) auto;padding:0 16px}
+.topbar,footer,#location,.eyebrow{font:750 .78rem ui-monospace,monospace;letter-spacing:.1em}
+.topbar{background:var(--deep);color:#fff8df;display:flex;justify-content:space-between;padding:14px 18px;border:2px solid var(--deep);border-radius:14px 14px 0 0}
+.hero{background:var(--paper);border:2px solid var(--deep);border-top:0;padding:clamp(18px,4vw,34px);box-shadow:8px 8px 0 #9ba99b}
+.hero>img{display:block;width:100%;height:auto;border-radius:18px}
+.hero h1{font-size:clamp(2rem,6vw,4rem);line-height:1;margin:.25em 0}
+.hero>div>p:last-child{font-size:clamp(1rem,2.3vw,1.22rem);max-width:68ch}
+.eyebrow{color:#466d64;margin:22px 0 0}
+.proof-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0;margin:24px 0 0;list-style:none}
+.proof-strip li{background:#edf5eb;border:2px solid var(--ink);border-radius:12px;padding:14px}
+.proof-strip strong,.proof-strip span{display:block}
+.proof-strip strong{color:#94411f;margin-bottom:5px}
+.proof-strip span{font-size:.9rem;line-height:1.35}
+.card{background:#fffdf6;border:2px solid var(--deep);border-radius:14px;padding:clamp(20px,5vw,38px);margin-top:30px;box-shadow:6px 6px 0 #9d9c8c}
+#location{color:#46645f}
+h2{font-size:clamp(1.65rem,5vw,2.6rem);margin:.35em 0}
+p,li{line-height:1.55}
+button,input{font:inherit;border:2px solid #263d37;background:#f3ebd0;color:#182623;padding:.72rem .9rem;border-radius:8px;max-width:100%}
+button{cursor:pointer;font-weight:750;box-shadow:0 3px 0 #b5ae96}
+button:hover{background:#d7e5d4}
+button:active{transform:translateY(2px);box-shadow:0 1px 0 #b5ae96}
+:focus-visible{outline:3px solid #a84720;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+aside,footer{padding:14px 4px}
+aside:not(:empty){margin-top:12px;background:#fff3c8;border-left:5px solid var(--coral);padding:12px 14px}
+label{display:block;margin:.5rem 0}
+.record{border-left:4px solid #42665d;padding-left:12px;overflow-wrap:anywhere}
+@media(max-width:650px){.proof-strip{grid-template-columns:1fr}.hero{box-shadow:5px 5px 0 #9ba99b}.topbar{border-radius:10px 10px 0 0}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

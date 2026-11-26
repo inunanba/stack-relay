@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Revision target lab",
+      "description": "Kiro IDE 1.x form of revision-check.kiro.hook. This runs after each spec task; the legacy userTriggered hook stays for the older panel play button.",
+      "trigger": "PostTaskExec",
+      "action": { "type": "command", "command": "npm test && npm run live" },
+      "timeout": 120
+    }
+  ]
+}

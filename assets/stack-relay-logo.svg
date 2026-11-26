@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" role="img" aria-labelledby="title desc">
+  <title id="title">Stack Relay logo</title>
+  <desc id="desc">A friendly lantern courier carries three linked record cards forward.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#163b42"/><stop offset="1" stop-color="#25584f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="280" rx="34" fill="#fff8df"/>
+  <path d="M0 204c128-39 212 22 344-4 139-27 270-64 456-18v98H0z" fill="#d8eadb"/>
+  <g transform="translate(42 30)">
+    <path d="M75 34c29-29 83-18 98 19 24-3 47 16 47 42 0 17-8 29-22 38 6 35-13 72-48 83-18 6-38 2-54-8-21 11-48 8-66-7-29-24-30-68-6-93-7-28 14-59 51-74z" fill="url(#night)" stroke="#102f35" stroke-width="6"/>
+    <path d="M81 59c15-15 50-15 66 1l-5 32H86z" fill="#ffd56a" stroke="#102f35" stroke-width="6"/>
+    <rect x="82" y="82" width="69" height="68" rx="18" fill="#fff8df" stroke="#102f35" stroke-width="6"/>
+    <circle cx="103" cy="112" r="6" fill="#102f35"/><circle cx="131" cy="112" r="6" fill="#102f35"/>
+    <path d="M108 130q10 9 20 0" fill="none" stroke="#102f35" stroke-width="5" stroke-linecap="round"/>
+    <path d="M91 151l-18 35m69-35 18 35" stroke="#102f35" stroke-width="7" stroke-linecap="round"/>
+    <path d="M66 184q14 16 30 0m58 0q14 16 30 0" fill="none" stroke="#102f35" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(214 76) rotate(-5)">
+    <rect width="126" height="82" rx="12" fill="#fff" stroke="#153a40" stroke-width="6"/>
+    <circle cx="28" cy="27" r="10" fill="#5d9a83"/><path d="M49 25h51M24 54h76" stroke="#153a40" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M334 119c21-25 37-30 62-26" fill="none" stroke="#e06b45" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 15"/>
+  <g transform="translate(391 67) rotate(3)">
+    <rect width="126" height="82" rx="12" fill="#fff" stroke="#153a40" stroke-width="6"/>
+    <circle cx="28" cy="27" r="10" fill="#e06b45"/><path d="M49 25h51M24 54h76" stroke="#153a40" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M515 111c22 22 41 26 65 16" fill="none" stroke="#e06b45" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 15"/>
+  <g transform="translate(569 83) rotate(-2)">
+    <rect width="126" height="82" rx="12" fill="#fff" stroke="#153a40" stroke-width="6"/>
+    <circle cx="28" cy="27" r="10" fill="#ffd56a"/><path d="M49 25h51M24 54h76" stroke="#153a40" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="236" y="220" fill="#153a40" font-family="ui-rounded,system-ui,sans-serif" font-size="48" font-weight="800" letter-spacing="1">STACK RELAY</text>
+  <text x="239" y="250" fill="#416861" font-family="system-ui,sans-serif" font-size="17" font-weight="650" letter-spacing="2">KEEP THE PROOF · REOPEN THE CHANGE</text>
+</svg>

@@ -1,0 +1,9 @@
+# Local-only artifacts
+.DS_Store
+node_modules/
+*.log
+screenshots/
+
+# Kiroween requires the Kiro project material in the public repository.
+!.kiro/
+!.kiro/**

@@ -1,0 +1,12 @@
+{
+  "name": "stack-relay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "links": "node scripts/check-links.js",
+    "live": "node --test live/*.test.js",
+    "package": "node scripts/check-package.js",
+    "check": "npm test && npm run links && npm run live && npm run package"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Stack Relay reopens only the decision affected by revised instructions while carrying forward valid checks and preserving the old record.">
+  <title>Stack Relay — Keep the proof, reopen the change</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="topbar"><span>STACK RELAY</span><span id="edition"></span></header>
+  <section class="hero" aria-labelledby="hero-title">
+    <img src="assets/stack-relay-logo.svg" alt="Stack Relay lantern courier carrying linked record cards" width="800" height="280">
+    <div>
+      <p class="eyebrow">REVISION-AWARE HANDOFF</p>
+      <h1 id="hero-title">Keep the proof. Reopen the change.</h1>
+      <p>When instructions change, Stack Relay carries forward checks that still apply, reopens the affected decision, and preserves the previous route as history.</p>
+    </div>
+    <ul class="proof-strip" aria-label="Stack Relay outcome">
+      <li><strong>Carry forward</strong><span>Inventory E-104 stays verified</span></li>
+      <li><strong>Reopen precisely</strong><span>Sorting returns to Card 3</span></li>
+      <li><strong>Preserve history</strong><span>Old Card 4 remains recorded</span></li>
+    </ul>
+  </section>
+  <section id="card" class="card" aria-labelledby="title">
+    <p id="location"></p>
+    <h2 id="title" tabindex="-1"></h2>
+    <div id="body"></div>
+    <nav id="actions" aria-label="Card actions"></nav>
+  </section>
+  <aside id="status" role="status" aria-live="polite"></aside>
+  <footer>FICTIONAL EXHIBIT KIT · LOCAL DEMO · NO EXTERNAL REQUESTS</footer>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

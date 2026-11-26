@@ -1,0 +1,11 @@
+{
+  "name": "Revision target lab",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npm test && npm run live"
+  }
+}
