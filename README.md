@@ -14,6 +14,8 @@ The demo uses a fictional exhibit kit and runs entirely in the browser with no e
 
 Try it (no sign-up): <https://inunanba.github.io/stack-relay/>
 
+Demo video: <https://youtu.be/5KXA34K4iiI>
+
 This is the public tree for Kiroween 2026, category Resurrection. Created by inunanba. MIT License.
 
 ## See the core behavior in one minute

@@ -1,6 +1,9 @@
-DRAFT — fill in the public GitHub and YouTube URLs on the official form before submit. Do not press Submit until those are in place.
-
 # Stack Relay
+
+- Category: Resurrection
+- Try it: https://inunanba.github.io/stack-relay/
+- Code: https://github.com/inunanba/stack-relay
+- Demo video: https://youtu.be/5KXA34K4iiI
 
 ## Inspiration
 
